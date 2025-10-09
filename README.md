@@ -138,3 +138,4 @@ Projeto desenvolvido exclusivamente para fins acadêmicos.
 Todos os direitos reservados © 2025 - Filipe de Lucena Paiva.
 
 ```
+OBS: Este arquivo foi criado por I.A. e editado pelo autor.
