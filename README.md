@@ -1,7 +1,3 @@
-Perfeito, Filipe 👌
-Aqui está o **README.md** completo, com o tom técnico e natural que você pediu — ideal para o GitHub, mas também com uma pegada organizada o suficiente para apresentar academicamente.
-
----
 
 ```markdown
 # 🏦 Banco **Brasil Digital**
