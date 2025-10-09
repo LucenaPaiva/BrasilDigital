@@ -1,5 +1,4 @@
 
-```markdown
 # 🏦 Banco **Brasil Digital**
 ### 💬 *"O seu banco em todo lugar."*
 
@@ -68,8 +67,6 @@ src/
 
 ````
 
----
-
 ## 💻 Como Executar o Projeto
 
 ### 🔧 Pré-requisitos
@@ -81,7 +78,7 @@ src/
 2. Compile o projeto:
    ```bash
    javac br/com/brasildigital/**/*.java
-````
+
 
 3. Execute a aplicação:
 
