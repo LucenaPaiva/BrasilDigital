@@ -77,13 +77,13 @@ src/
 1. Navegue até a pasta `src`
 2. Compile o projeto:
    ```bash
-   javac br/com/brasildigital/**/*.java
+   javac brasildigital/**/*.java
 
 
 3. Execute a aplicação:
 
    ```bash
-   java br.com.brasildigital.app.Main
+   java brasildigital.src.app.Main
    ```
 
 ### 🧠 Execução via IDE
